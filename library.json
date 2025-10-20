@@ -1,0 +1,19 @@
+{
+  "name": "MotorController",
+  "version": "1.0.0",
+  "author": "zrc",
+  "license": "MIT",
+  "description": "A simple PID-based DC motor controller for ESP32 using hall encoder feedback.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/你的用户名/MotorController.git"
+  },
+  "dependencies": [
+    {
+      "name": "PID",
+      "version": "^1.2.1"
+    }
+  ],
+  "frameworks": ["arduino"],
+  "platforms": ["espressif32"]
+}
